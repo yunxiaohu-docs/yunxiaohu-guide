@@ -2,10 +2,11 @@
 
 > 官网：[云小狐](https://www.yunxiaohu.com/) · 本仓库整理 云小狐 的使用教程、相关工具和常见问题，持续更新。
 
-关键词：sing-box · default_interface · Mihomo -t · 配置文件检查 · Mihomo · convert-ruleset · sing-box format · JSON 配置格式化 · sing-box check · sing-box 配置检查 · unified-delay · proxy-providers override udp · Mihomo include-all · Clash Meta 策略组 · Mihomo proxy-server-nameserver-policy · rule-set 启动解析 · rule-providers format · geodata-mode · Mihomo 配置检查 · proxy-groups · Mihomo 规则命中 · RULE-SET 配置 · 订阅链接泄露 · 分享链接轮换 · 订阅链接 · Clash · 境外 Apple ID · Shadowrocket · 云小狐续费 · 流量包购买
+关键词：sing-box · http_client · default_interface · Mihomo -t · 配置文件检查 · Mihomo · convert-ruleset · sing-box format · JSON 配置格式化 · sing-box check · sing-box 配置检查 · unified-delay · proxy-providers override udp · Mihomo include-all · Clash Meta 策略组 · Mihomo proxy-server-nameserver-policy · rule-set 启动解析 · rule-providers format · geodata-mode · Mihomo 配置检查 · proxy-groups · Mihomo 规则命中 · RULE-SET 配置 · 订阅链接泄露 · 分享链接轮换 · 订阅链接 · Clash · 境外 Apple ID · Shadowrocket · 云小狐续费
 
 ## 教程
 
+- [sing-box download_detour 如何迁移到 http_client：远程 rule-set 配置修正](docs/tutorials/sing-box-download-detour-http-client-migration.md)
 - [sing-box route.default_interface 怎么写：TUN 固定网卡配置与 check 排查](docs/tutorials/sing-box-route-default-interface.md)
 - [Mihomo -t 怎么用：指定配置文件与配置目录检查](docs/tutorials/mihomo-t-config-check.md)
 - [sing-box format 怎么用：先预览再写回 JSON 配置](docs/tutorials/sing-box-format-json-preview-write.md)
