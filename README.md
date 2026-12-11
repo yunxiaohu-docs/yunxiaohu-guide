@@ -2,7 +2,7 @@
 
 > 官网：[云小狐](https://www.yunxiaohu.com/) · 本仓库整理 云小狐 的使用教程、相关工具和常见问题，持续更新。
 
-关键词：sing-box · route.default_interface · auto_detect_interface · http_client · default_interface · Mihomo -t · 配置文件检查 · Mihomo · convert-ruleset · sing-box format · JSON 配置格式化 · sing-box check · sing-box 配置检查 · unified-delay · proxy-providers override udp · Mihomo include-all · Clash Meta 策略组 · Mihomo proxy-server-nameserver-policy · rule-set 启动解析 · rule-providers format · geodata-mode · Mihomo 配置检查 · proxy-groups · Mihomo 规则命中 · RULE-SET 配置 · 订阅链接泄露 · 分享链接轮换 · 订阅链接 · Clash · 境外 Apple ID
+关键词：sing-box check · unknown field · sing-box · route.default_interface · auto_detect_interface · http_client · default_interface · Mihomo -t · 配置文件检查 · Mihomo · convert-ruleset · sing-box format · JSON 配置格式化 · sing-box 配置检查 · unified-delay · proxy-providers override udp · Mihomo include-all · Clash Meta 策略组 · Mihomo proxy-server-nameserver-policy · rule-set 启动解析 · rule-providers format · geodata-mode · Mihomo 配置检查 · proxy-groups · Mihomo 规则命中 · RULE-SET 配置 · 订阅链接泄露 · 分享链接轮换 · 订阅链接 · Clash
 
 ## 教程
 
@@ -45,6 +45,7 @@
 
 ## 常见问题
 
+- [sing-box check 报错 unknown field 怎么排查：配置字段与核心版本核对](docs/faq/sing-box-check-unknown-field.md)
 - [Mihomo proxy-server-nameserver-policy：启动时 rule-set 不生效怎么办](docs/faq/mihomo-proxy-server-nameserver-policy-rule-set-startup.md)
 - [Mihomo 配置检查报错怎么排查：-t、proxy-groups 与 proxy-providers](docs/faq/mihomo-config-check-proxy-groups-providers.md)
 - [订阅链接泄露后的处理：分享链接轮换与接入凭证重置](docs/faq/subscription-link-leak-rotation-and-credential-reset.md)
