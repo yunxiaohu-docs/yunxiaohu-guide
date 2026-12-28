@@ -2,10 +2,11 @@
 
 > 官网：[云小狐](https://www.yunxiaohu.com/) · 本仓库整理 云小狐 的使用教程、相关工具和常见问题，持续更新。
 
-关键词：sing-box · WireGuard reserved · TUN stack · unknown field · sing-box check · route.default_interface · auto_detect_interface · http_client · default_interface · Mihomo -t · 配置文件检查 · Mihomo · convert-ruleset · sing-box format · JSON 配置格式化 · sing-box 配置检查 · unified-delay · proxy-providers override udp · Mihomo include-all · Clash Meta 策略组 · Mihomo proxy-server-nameserver-policy · rule-set 启动解析 · rule-providers format · geodata-mode · Mihomo 配置检查 · proxy-groups · Mihomo 规则命中 · RULE-SET 配置 · 订阅链接泄露 · 分享链接轮换
+关键词：sing-box action · sing-box check · sing-box · WireGuard reserved · TUN stack · unknown field · route.default_interface · auto_detect_interface · http_client · default_interface · Mihomo -t · 配置文件检查 · Mihomo · convert-ruleset · sing-box format · JSON 配置格式化 · sing-box 配置检查 · unified-delay · proxy-providers override udp · Mihomo include-all · Clash Meta 策略组 · Mihomo proxy-server-nameserver-policy · rule-set 启动解析 · rule-providers format · geodata-mode · Mihomo 配置检查 · proxy-groups · Mihomo 规则命中 · RULE-SET 配置 · 订阅链接泄露
 
 ## 教程
 
+- [sing-box route.rules 的 action 字段怎么写：最小配置与 check 验证](docs/tutorials/sing-box-route-rules-action-check.md)
 - [sing-box TUN stack 字段废弃怎么排查与迁移](docs/tutorials/sing-box-tun-stack-field-migration.md)
 - [sing-box route.default_interface 单字段迁移：固定默认网卡并用 check 验证](docs/tutorials/sing-box-route-default-interface-migration.md)
 - [sing-box auto_detect_interface 配置方法：TUN 模式如何验证默认网卡绑定](docs/tutorials/sing-box-auto-detect-interface-config.md)
