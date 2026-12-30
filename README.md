@@ -2,10 +2,11 @@
 
 > 官网：[云小狐](https://www.yunxiaohu.com/) · 本仓库整理 云小狐 的使用教程、相关工具和常见问题，持续更新。
 
-关键词：sing-box route.final · sing-box check · sing-box action · sing-box · WireGuard reserved · TUN stack · unknown field · route.default_interface · auto_detect_interface · http_client · default_interface · Mihomo -t · 配置文件检查 · Mihomo · convert-ruleset · sing-box format · JSON 配置格式化 · sing-box 配置检查 · unified-delay · proxy-providers override udp · Mihomo include-all · Clash Meta 策略组 · Mihomo proxy-server-nameserver-policy · rule-set 启动解析 · rule-providers format · geodata-mode · Mihomo 配置检查 · proxy-groups · Mihomo 规则命中 · RULE-SET 配置
+关键词：sing-box · default_network_strategy · sing-box route.final · sing-box check · sing-box action · WireGuard reserved · TUN stack · unknown field · route.default_interface · auto_detect_interface · http_client · default_interface · Mihomo -t · 配置文件检查 · Mihomo · convert-ruleset · sing-box format · JSON 配置格式化 · sing-box 配置检查 · unified-delay · proxy-providers override udp · Mihomo include-all · Clash Meta 策略组 · Mihomo proxy-server-nameserver-policy · rule-set 启动解析 · rule-providers format · geodata-mode · Mihomo 配置检查 · proxy-groups · Mihomo 规则命中
 
 ## 教程
 
+- [sing-box default_network_strategy 怎么写：default 与 fallback 的区别及 check 验证](docs/tutorials/sing-box-default-network-strategy-check.md)
 - [sing-box route.final 怎么写：默认出站最小配置与 check 验证](docs/tutorials/sing-box-route-final-default-outbound-check.md)
 - [sing-box route.rules 的 action 字段怎么写：最小配置与 check 验证](docs/tutorials/sing-box-route-rules-action-check.md)
 - [sing-box TUN stack 字段废弃怎么排查与迁移](docs/tutorials/sing-box-tun-stack-field-migration.md)
